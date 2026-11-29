@@ -1,0 +1,53 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  // Optional: the default model, written as "provider/model-id".
+  // "model": "nolai/qwen3.8",
+
+  // OpenAI, Anthropic (Claude) and OpenRouter are built in: set their API key
+  // in .env and their models appear. Only other providers, such as NOLAI,
+  // need to be defined here. See "Using another provider" in README.md.
+  "providers": {
+    "nolai": {
+      "name": "chat.nolai.nl",
+      // The API key is read from this environment variable.
+      "env": ["NOLAI_API_KEY"],
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        // Open WebUI's OpenAI-compatible endpoint (note: /api/v1, not /v1).
+        "baseURL": "https://chat.nolai.nl/api/v1"
+      },
+      "models": {
+        "clef-27b": {
+          "name": "Clef 27B",
+          "modelID": "CLUSTER.clef:27b"
+        },
+        "deepseek-v4-flash": {
+          "name": "DeepSeek V4 Flash",
+          "modelID": "CLUSTER.hf.co/unsloth/DeepSeek-V4-Flash-0731-GGUF:UD-Q8_K_XL"
+        },
+        "laguna-s-2.1": {
+          "name": "Laguna S 2.1",
+          "modelID": "CLUSTER.laguna-s-2.1:latest"
+        },
+        "nimble-9b": {
+          "name": "Nimble 9B",
+          "modelID": "CLUSTER.nimble:9b"
+        },
+        "ornith-1.5-35b": {
+          "name": "Ornith 1.5 35B",
+          "modelID": "CLUSTER.ornith-1.5:35b"
+        },
+        "qwen3.8": {
+          "name": "Qwen 3.8",
+          "modelID": "CLUSTER.qwen3.8:latest"
+        },
+        // Temporary fallback for when NOLAI's CLUSTER backend is unavailable.
+        "qwen3-4b-heretic": {
+          "name": "Qwen3 4B (ERASMUS fallback)",
+          "modelID": "ERASMUS.qwen3-4b-heretic:latest"
+        }
+      }
+    }
+  }
+}

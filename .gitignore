@@ -1,0 +1,8 @@
+# Secrets: never commit or share
+.env
+.env.*
+!.env.example
+
+# Local files
+node_modules/
+.remember/
