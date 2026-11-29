@@ -1,7 +1,9 @@
 # OpenCode 2.0 in a sandbox with Docker Desktop
 
-These files accompany the video **"Je AI-agent, veilig ingekapseld?"** ("Your AI agent, safely contained?")
-▶ https://youtu.be/zheHoxJlrpE
+These files accompany the following video:
+
+- ▶ **English:** [OpenCode 2.0 in a Docker Sandbox](https://www.youtube.com/watch?v=IGjiQLE4G9o)
+- ▶ **Dutch:** [Hoe draai je OpenCode 2.0 in een Sandbox](https://youtu.be/zheHoxJlrpE)
 
 They let you run the AI agent OpenCode 2.0 in an isolated Linux environment (a *sandbox*) on your Windows 11 computer. Of the files on your computer, the agent can only access those in your project folder.
 
